@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oskar Kadera - Illustrator</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-box">OK</span>
+            <span class="logo-text">OSKAR<br>KADERA</span>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="nav-menu">
+            <div class="nav-links">
+                <a href="#works">WORKS</a>
+                <a href="#about">ABOUT</a>
+                <a href="#awards">AWARDS</a>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="about">
+            <div class="hero-content">
+                <span class="subtitle">I L L U S T R A T O R</span>
+                <h1 class="bounce-in">OSKAR<br>KADERA</h1>
+                <p class="fade-in-up">Colour illusion in a weird known Circlet Visual Artist <span class="badge-icon"><i
+                            class="fas fa-trophy"></i></span></p>
+                <div class="btn-group fade-in-up">
+                    <a href="#" class="btn btn-primary"><span class="btn-icon">▶</span> LEARN MORE</a>
+                </div>
+            </div>
+            <div class="hero-image float-animation">
+                <!-- Using a visually interesting CSS placeholder object instead of an image to keep it self-contained or an external placeholder -->
+                <div class="mock-3d-illustration">
+                    <img src="Screenshot 2026-03-30 221339.png" alt="Hero 3D Art" />
+                    <!-- CSS Overlays for style -->
+                    <div class="overlay-shape shape-1"></div>
+                    <div class="overlay-shape shape-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO CARDS -->
+        <section class="portfolio" id="works">
+            <div class="card card-red hover-up">
+                <div class="card-header">
+                    <span class="card-num">01</span>
+                    <span class="card-category">CHARACTER DESIGN</span>
+                    <button class="icon-btn"><i class="fas fa-magic"></i></button>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&auto=format&fit=crop"
+                        alt="Swesco Maskot">
+                </div>
+                <div class="card-body">
+                    <h2>Swesco Maskot</h2>
+                    <p>Character for replace canvas design and user guide manual.</p>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-secondary"><span class="btn-icon">▶</span> VIEW CASE</button>
+                </div>
+            </div>
+
+            <div class="card card-light hover-up">
+                <div class="card-header">
+                    <span class="card-num">02</span>
+                    <span class="card-category">BRANDING</span>
+                    <button class="icon-btn"><i class="far fa-lightbulb"></i></button>
+                </div>
+                <div class="card-image card-image-square">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d3098f71?w=500&auto=format&fit=crop"
+                        alt="Best of 2023">
+                </div>
+                <div class="card-body">
+                    <h2>Best of 2023</h2>
+                    <p>Various works</p>
+                    <div class="tags">
+                        <span class="tag">UI</span>
+                        <span class="tag">LOGOTYPE</span>
+                        <span class="tag">FLAT</span>
+                    </div>
+                </div>
+                <div class="card-footer align-right">
+                    <button class="btn btn-rounded">▶</button>
+                </div>
+            </div>
+
+            <div class="card card-red hover-up">
+                <div class="card-header">
+                    <span class="card-num">03</span>
+                    <span class="card-category">GEOMETRY</span>
+                    <button class="icon-btn"><i class="fas fa-pen"></i></button>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=500&auto=format&fit=crop"
+                        alt="Cusco Barista">
+                </div>
+                <div class="card-body">
+                    <h2>Cusco Barista</h2>
+                    <p>Colorless coffee</p>
+                    <div class="tags">
+                        <span class="tag tag-yellow">ILLUSTRATION</span>
+                        <span class="tag">PRINT</span>
+                    </div>
+                </div>
+                <div class="card-footer align-right">
+                    <button class="btn btn-rounded">▶</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONFERENCES & EVENTS -->
+        <section class="events">
+            <h2 class="section-title">Conferences & Events</h2>
+            <div class="tabs">
+                <button class="tab">PAST</button>
+                <button class="tab active">CURRENT</button>
+                <button class="tab">CONTESTS</button>
+            </div>
+
+            <div class="event-list">
+                <div class="event-row hover-scale">
+                    <span class="event-year">2023</span>
+                    <div class="event-logo"><i class="fas fa-arrow-up"></i></div>
+                    <h3 class="event-name">Bump Festival</h3>
+                    <div class="event-location"><i class="fas fa-map-marker-alt"></i> Kortrijk, BE</div>
+                    <div class="event-topic"><i class="fas fa-comment-alt"></i> Design Events</div>
+                    <div class="event-arrow"><i class="fas fa-chevron-right"></i></div>
+                </div>
+
+                <div class="event-row hover-scale">
+                    <span class="event-year">2023</span>
+                    <div class="event-logo"><strong>AR</strong></div>
+                    <h3 class="event-name">FCR Creative</h3>
+                    <div class="event-location"><i class="fas fa-map-marker-alt"></i> Paris, FR</div>
+                    <div class="event-topic"><i class="fas fa-cube"></i> Creativity</div>
+                    <div class="event-arrow"><i class="fas fa-chevron-right"></i></div>
+                </div>
+
+                <div class="event-row active-event hover-scale">
+                    <span class="event-year">2023</span>
+                    <div class="event-logo circle-logo"></div>
+                    <h3 class="event-name">OFFF Festival</h3>
+                    <div class="event-location"><i class="fas fa-map-marker-alt"></i> Barcelona, ES</div>
+                    <div class="event-topic"><i class="fas fa-video"></i> New Vision</div>
+                    <div class="event-arrow arrow-highlight"><i class="fas fa-play"></i></div>
+                </div>
+
+                <div class="event-row hover-scale">
+                    <span class="event-year">2024</span>
+                    <div class="event-logo stripe-logo"></div>
+                    <h3 class="event-name">Open Studio</h3>
+                    <div class="event-location"><i class="fas fa-map-marker-alt"></i> Glasgow, UK</div>
+                    <div class="event-topic"><i class="fas fa-comments"></i> Trends & Style</div>
+                    <div class="event-arrow"><i class="fas fa-chevron-right"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BEST OF THE BEST -->
+        <section class="best-of-best" id="awards">
+            <div class="best-content fade-in-left">
+                <div class="logo">
+                    <span class="logo-box">OK</span>
+                    <span class="logo-text">OSKAR<br>KADERA</span>
+                </div>
+                <h2>2023 Best<br>of the best</h2>
+                <div class="divider">
+                    <span></span><span></span><span></span>
+                </div>
+                <p>Nunc aenean tellus viverra tuer adipiscing ipsum dolor amet.</p>
+                <button class="btn btn-secondary mt-2"><span class="btn-icon">▶</span> VIEW CASE</button>
+            </div>
+            <div class="best-image fade-in-right">
+                <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?w=800&auto=format&fit=crop"
+                    alt="Best of 2023 Display">
+            </div>
+        </section>
+
+        <!-- PERSONAL AWARDS -->
+        <section class="personal-awards">
+            <div class="awards-title">
+                <span class="subtitle">AWARDS</span>
+                <h2>Personal<br>Awards</h2>
+                <div class="nav-arrows">
+                    <button class="nav-arrow"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-arrow"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="award-cards">
+                <div class="award-card highlight-card pulse-animation">
+                    <span class="award-year">2022</span>
+                    <div class="award-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>World Brand<br>Design Awards</h3>
+                    <p>Repellat accusamus repellat aliquam et odio iusto eiumod.</p>
+                    <button class="btn btn-primary small-btn"><span class="btn-icon">▶</span> LEARN MORE</button>
+                </div>
+
+                <div class="award-card outline-card">
+                    <div class="award-icon"><i class="fas fa-cubes"></i></div>
+                    <h3>The Young Ones<br>ADC Competition</h3>
+                    <span class="tag tag-yellow">2021</span>
+                </div>
+
+                <div class="award-card outline-card">
+                    <div class="award-icon"><i class="fas fa-asterisk"></i></div>
+                    <h3>Graphic Design<br>USA Award</h3>
+                    <span class="tag tag-yellow">2021</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FIND ME HERE -->
+        <section class="find-me">
+            <div class="find-me-card fade-in-up">
+                <h2>You can find<br>me here:</h2>
+                <div class="social-links-large">
+                    <a href="#" class="social-btn sb-pink"><i class="fas fa-basketball-ball"></i></a>
+                    <a href="#" class="social-btn sb-blue active"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-btn sb-purple"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="social-btn sb-cyan"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn sb-dark-pink"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="logo">
+            <span class="logo-box">OK</span>
+            <span class="logo-text">OSKAR<br>KADERA</span>
+        </div>
+        <nav class="footer-nav">
+            <a href="#works">WORKS</a>
+            <a href="#about">ABOUT</a>
+            <a href="#awards">AWARDS</a>
+            <a href="#contacts">CONTACTS</a>
+        </nav>
+        <div class="footer-copy">
+            <p>2023 COPYRIGHT<br>ALL RIGHTS RESERVED</p>
+        </div>
+    </footer>
+</body>
+
+</html>
